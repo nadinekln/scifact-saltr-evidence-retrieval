@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scifact-saltr-evidence-retrieval"
+version = "1.0.0"
+description = "SciFact scientific evidence retrieval, SALTR learning-to-rank, and confidence-aware RAG research prototype"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "pandas>=2.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

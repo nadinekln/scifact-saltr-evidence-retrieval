@@ -1,0 +1,37 @@
+{
+  "minilm": {
+    "encodage_docs_s": 16.2,
+    "hnsw_ms_par_requete": 0.206,
+    "exact_ms_par_requete": 0.173,
+    "recall10_hnsw_vs_exact": 0.9995,
+    "taille_index_Mo": 8.7
+  },
+  "mpnet": {
+    "encodage_docs_s": 125.2,
+    "hnsw_ms_par_requete": 0.298,
+    "exact_ms_par_requete": 0.202,
+    "recall10_hnsw_vs_exact": 0.9995,
+    "taille_index_Mo": 16.7
+  },
+  "e5": {
+    "encodage_docs_s": 147.4,
+    "hnsw_ms_par_requete": 0.461,
+    "exact_ms_par_requete": 0.311,
+    "recall10_hnsw_vs_exact": 0.9994,
+    "taille_index_Mo": 16.7
+  },
+  "bge": {
+    "encodage_docs_s": 154.4,
+    "hnsw_ms_par_requete": 0.332,
+    "exact_ms_par_requete": 0.199,
+    "recall10_hnsw_vs_exact": 0.9995,
+    "taille_index_Mo": 16.7
+  },
+  "gte": {
+    "encodage_docs_s": 39.0,
+    "hnsw_ms_par_requete": 0.394,
+    "exact_ms_par_requete": 0.284,
+    "recall10_hnsw_vs_exact": 0.994,
+    "taille_index_Mo": 16.7
+  }
+}

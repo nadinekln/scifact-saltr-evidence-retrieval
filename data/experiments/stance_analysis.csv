@@ -1,0 +1,4 @@
+stance,n,rang_moyen_ce_ft,rang_moyen_sans_nli,rang_moyen_saltr,top1_sans_nli,top1_saltr
+neutre,269,3.558,2.465,2.39,0.691,0.665
+réfute,45,5.778,3.756,3.511,0.689,0.644
+soutient,16,1.438,1.062,1.062,0.938,0.938

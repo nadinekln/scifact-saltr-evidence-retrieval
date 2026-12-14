@@ -1,0 +1,31 @@
+query_id,question,status,confidence,verdict,n_sources
+1,0-dimensional biomaterials show inductive properties.,reserved,0.319,VERDICT: INSUFFICIENT,5
+100,All hematopoietic stem cells segregate their chromosomes randomly.,answered,0.863,VERDICT: SUPPORTED,5
+1012,Radioiodine treatment of non-toxic multinodular goitre reduces thyroid volume.,answered,0.684,VERDICT: SUPPORTED,5
+1014,Rapamycin decreases the concentration of triacylglycerols in fruit flies.,reserved,0.576,VERDICT: INSUFFICIENT,5
+1019,Rapid phosphotransfer rates govern fidelity in two component systems,reserved,0.398,VERDICT: MIXED,5
+1020,Rapid up-regulation and higher basal expression of interferon-induced genes increase survival of granule cell neurons that are infected by West Nile virus.,answered,0.712,VERDICT: SUPPORTED,5
+1021,Rapid up-regulation and higher basal expression of interferon-induced genes reduce survival of granule cell neurons that are infected by West Nile virus.,answered,0.761,VERDICT: REFUTED,5
+1024,Recurrent mutations occur frequently within CTCF anchor sites adjacent to oncogenes.,reserved,0.377,VERDICT: INSUFFICIENT,5
+1029,Reduced responsiveness to interleukin-2 in regulatory T cells is associated with greater resistance to autoimmune diseases such as Type 1 Diabetes.,answered,0.888,"Erreur pendant la génération Groq : Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8whcdzpesva5rkv2cp9q102` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5433, Requested 2661. Please try again in 705ms. Need more tokens? Upgrade to Dev Tier to",5
+1041,Replacement of histone H2A with H2A.Z slows gene activation in yeasts by stabilizing +1 nucleosomes.,reserved,0.507,VERDICT: MIXED,5
+1049,Ribosomopathies have a low degree of cell and tissue specific pathology.,answered,0.705,VERDICT: REFUTED,5
+1062,S-nitrosylated GAPDH physiologically transnitrosylates histone deacetylases.,answered,0.968,VERDICT: SUPPORTED,5
+1086,Sildenafil improves erectile function in men who experience sexual dysfunction as a result of the use of SSRI antidepressants.,answered,0.979,VERDICT: SUPPORTED,5
+1088,Silencing of Bcl2 is important for the maintenance and progression of tumors.,answered,0.725,VERDICT: REFUTED,5
+1089,Smc5/6 engagment drives the activation of SUMO E3 ligase Mms21 by ATP-dependent remolding.,answered,0.967,VERDICT: SUPPORTED,5
+1099,Statins decrease blood cholesterol.,insufficient,0.236,VERDICT: INSUFFICIENT,5
+1100,Statins increase blood cholesterol.,insufficient,0.171,VERDICT: INSUFFICIENT,5
+1104,Stroke patients with prior use of direct oral anticoagulants have a lower risk of in-hospital mortality than stroke patients with prior use of warfarin.,answered,0.957,VERDICT: SUPPORTED,5
+1107,Subcutaneous fat depots undergo extensive browning processes after cold exposure.,reserved,0.453,VERDICT: SUPPORTED,5
+1110,Suboptimal nutrition is not predictive of chronic disease,insufficient,0.251,VERDICT: INSUFFICIENT,5
+1121,Synaptic activity enhances local release of brain derived neurotrophic factor from postsynaptic dendrites.,answered,0.775,VERDICT: SUPPORTED,5
+113,Angiotensin converting enzyme inhibitors are associated with increased risk for functional renal insufficiency.,answered,0.793,VERDICT: SUPPORTED,5
+1130,T regulatory cells (tTregs) lacking αvβ8 are more adept at suppressing pathogenic T-cell responses during active inflammation.,answered,0.953,VERDICT: REFUTED,5
+1132,TCR/CD3 microdomains are a required to induce the immunologic synapse to activate T cells.,insufficient,0.131,VERDICT: INSUFFICIENT,5
+1137,TNFAIP3 is a tumor suppressor in glioblastoma.,answered,0.943,VERDICT: REFUTED,5
+1140,Taking 400mg of α-tocopheryl acetate helps to prevent prostate cancer.,answered,0.947,VERDICT: REFUTED,5
+1144,Taxation of sugar-sweetened beverages had no effect on the incidence rate of type II diabetes in India.,answered,0.888,VERDICT: REFUTED,5
+1146,Teaching hospitals do not provide better care than non-teaching hospitals.,answered,0.918,VERDICT: INSUFFICIENT,5
+115,Anthrax spores can be disposed of easily after they are dispersed.,answered,0.986,VERDICT: REFUTED,5
+1150,Tetraspanin-3 is a causative factor in the development of acute myelogenous leukemia,answered,0.964,VERDICT: SUPPORTED,5
